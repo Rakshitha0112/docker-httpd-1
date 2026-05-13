@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed May 13 11:38:07 UTC 2026
+https\://repo.maven.apache.org/maven2/.lastUpdated=1778672287230
+http\://0.0.0.0/.error=Could not transfer artifact org.apache.maven.reporting\:maven-reporting-api\:pom\:2.0.6 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [maven1 (http\://repo1.maven.org/maven2, default, releases+snapshots), apache.snapshots (http\://repository.apache.org/snapshots, default, snapshots)]
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1778672287197
